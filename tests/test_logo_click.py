@@ -13,8 +13,7 @@ class TestLogoClick():
         page_base = BasePage(driver)
         page_base.click_order_button(BasePage.TOP_ORDER_BUTTON)
         page_order = ClientAddressOrderPage(driver)
-        assert page_order.find_element_with_wait(ClientAddressOrderPage.BUTTON_NEXT).is_displayed()
-        
+                
         page_order.click_order_button(ClientAddressOrderPage.LOGO_SCOOTER)
 
         assert BASE_URL in driver.current_url

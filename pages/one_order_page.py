@@ -9,7 +9,7 @@ class ClientAddressOrderPage(BasePage):
     SURNAME_FIELD = [By.XPATH, "//input[@placeholder = '* Фамилия']"]
     ADDRESS_FIELD = [By.XPATH, "//input[@placeholder = '* Адрес: куда привезти заказ']"]
     METRO_STATION_FIELD = [By.XPATH, "//input[@placeholder = '* Станция метро']"]
-    METRO_STATION_MEANING = [By.XPATH, "//button[@value='{n}']"] # and normalize-space()='Красносельская']"]
+    METRO_STATION_MEANING = [By.XPATH, "//button[@value='{n}']"] 
     TELEFON_FIELD = [By.XPATH, "//input[contains(@placeholder,'Телефон')]"]
     BUTTON_NEXT = (By.XPATH, '//button[normalize-space()="Далее"]')
     LOGO_SCOOTER = (By.XPATH, "//a[@class = 'Header_LogoScooter__3lsAR']")

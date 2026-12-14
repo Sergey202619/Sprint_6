@@ -12,11 +12,11 @@ class RentalPeriodOrderPage(ClientAddressOrderPage):
     CHOICE_OF_TERM = [By.XPATH, "//div[contains(text(), '{value}')]"]
     CHECKBOX_COLOUR_SCOOTER = [By.XPATH, '//input[@id= "{colour}"]']
     COMMENT_FIELD = [By.XPATH, "//input[@placeholder = 'Комментарий для курьера'] "]
-    ORDER_BUTTON = [By.XPATH, "//button[(contains(@class, 'Button_Middle__1CSJM') and normalize-space()='Заказать') ]"]
-    BUTTON_YES = [By.XPATH, "//button[(contains(@class, 'Button_Middle__1CSJM') and normalize-space()='Да') ]"]
+    ORDER_BUTTON = [By.XPATH, "//button[(contains(@class, 'Button_Middle') and normalize-space()='Заказать') ]"]
+    BUTTON_YES = [By.XPATH, "//button[(contains(@class, 'Button_Middle') and normalize-space()='Да') ]"]
     WINDOW_SUCCESFUL_ORDER = [By.XPATH, "//div[@class = 'Order_ModalHeader__3FDaJ']"]  
 
-    @allure.step("Выборо срока аренды из выпадающего списка")
+    @allure.step("Выбор срока аренды из выпадающего списка")
     def choice_of_term(self, value):
         by, locator = self.CHOICE_OF_TERM
         self.click_order_button((by, locator.format(value=value)))
